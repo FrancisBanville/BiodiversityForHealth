@@ -304,8 +304,8 @@ AT1_uuid <- get_uuid(name = "Homo sapiens", n = 42)
 AT1_img <- get_phylopic(uuid = AT1_uuid[37])
 
 # Rhinolophus hipposideros (Action track 2)
-AT2_uuid <- get_uuid(name = "Rhinolophus hipposideros")
-AT2_img <- get_phylopic(uuid = AT2_uuid)
+AT2_uuid <- get_uuid(name = "SARS-CoV-", n = 2)
+AT2_img <- get_phylopic(uuid = AT2_uuid[2])
 
 # Aedes aegypti (Action track 3)
 AT3_uuid <- get_uuid(name = "Aedes aegypti")
@@ -534,7 +534,7 @@ ggplot() +
   
   # add icons
   add_phylopic(img = AT1_img, x = 7, y = 115, ysize = 0.7) +
-  add_phylopic(img = AT2_img, x = 6, y = 110, ysize = 0.7) +
+  add_phylopic(img = AT2_img, x = 6, y = 111, ysize = 0.5) +
   add_phylopic(img = AT3_img, x = 5, y = 85, ysize = 0.4) +
   add_phylopic(img = AT4_img, x = 4, y = 123, ysize = 0.7) +
   add_phylopic(img = AT5_img, x = 3, y = 50, ysize = 0.6) +
@@ -545,7 +545,7 @@ ggplot() +
   
   # add proportions of usable indicators for each action track
   annotate("text", x = c(7, 6, 5, 4, 3, 2, 1), 
-           y = c(130, 125, 103, 138, 65, 188, 210),
+           y = c(128, 125, 103, 138, 65, 188, 210),
            label = paste0(round(df_use$prop_usable, 0), "%"))
 
 
@@ -617,7 +617,7 @@ ggplot() +
   
   # add icons
   add_phylopic(img = AT1_img, x = 1, y = 0.1, ysize = 0.15) +
-  add_phylopic(img = AT2_img, x = 2, y = 0.1, ysize = 0.15) +
+  add_phylopic(img = AT2_img, x = 2, y = 0.1, ysize = 0.12) +
   add_phylopic(img = AT3_img, x = 3, y = 0.07, ysize = 0.07) +
   add_phylopic(img = AT4_img, x = 4, y = 0.1, ysize = 0.15) +
   add_phylopic(img = AT5_img, x = 5, y = 0.1, ysize = 0.1) +
@@ -760,7 +760,7 @@ ggplot() +
 
   # add icons
   add_phylopic(img = AT1_img, x = 1, y = 0.1, ysize = 0.2) +
-  add_phylopic(img = AT2_img, x = 2, y = 0.1, ysize = 0.2) +
+  add_phylopic(img = AT2_img, x = 2, y = 0.1, ysize = 0.15) +
   add_phylopic(img = AT3_img, x = 3, y = 0.1, ysize = 0.1) +
   add_phylopic(img = AT4_img, x = 4, y = 0.1, ysize = 0.2) +
   add_phylopic(img = AT5_img, x = 5, y = 0.1, ysize = 0.15) +
